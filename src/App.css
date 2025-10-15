@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(-45deg, #0a0a0a, #1a1a1a, #111, #0d1b2a);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+#root {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  height: 100vh !important;
+  padding-top: 60px !important; 
+}
+
+.card {
+  margin: 0 !important;
+  top: 0 !important;
+  position: relative !important;
+  transform: none !important;
+  animation: fadeSlide 1s ease forwards;
+  opacity: 0;
+  transform: translateY(40px);
+  
+}
+
+@keyframes fadeSlide {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
+
+
